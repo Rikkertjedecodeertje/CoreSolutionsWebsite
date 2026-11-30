@@ -158,9 +158,14 @@ async function checkWaitlists() {
         await page.waitForTimeout(150);
         assert((await logos.first().boundingBox()).x < firstX, 'The carousel must advance');
         await carousel.getByRole('button', { name: /pauzeren|pause/i }).click();
-        const pausedX = (await logos.first().boundingBox()).x;
+        await carousel.getByRole('button', { name: /hervatten|resume/i }).waitFor();
+        const track = carousel.locator('[data-paused="true"]');
+        const pausedX = await track.evaluate(async (element) => {
+          await element.getAnimations()[0].ready;
+          return element.getBoundingClientRect().x;
+        });
         await page.waitForTimeout(150);
-        assert.equal((await logos.first().boundingBox()).x, pausedX);
+        assert.equal((await track.boundingBox()).x, pausedX, 'The paused carousel stays in place');
       }
 
       await questions.first().click();
