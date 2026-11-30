@@ -1,5 +1,6 @@
 import { PillenPopperSignup } from '@/components/PillenPopperSignup';
 import { PillenPopperHowItWorks } from '@/components/PillenPopperHowItWorks';
+import { PillenPopperWaitlistDetails, PillenPopperWaitlistLogos } from '@/components/PillenPopperWaitlistDetails';
 import type { Metadata } from 'next';
 import { ArrowDown, ArrowRight, Check } from 'lucide-react';
 import { assetPath } from '@/lib/sitePath';
@@ -39,8 +40,11 @@ export default function WaitlistPage() {
         <p><Check size={18} aria-hidden="true" /> Bedienen met handpalm of onderarm</p>
         <p><Check size={18} aria-hidden="true" /> Splitten zonder scherp mes</p>
       </div>
+      <PillenPopperWaitlistLogos locale="nl" />
       <PillenPopperHowItWorks locale="nl" />
       <PillenPopperSignup locale="nl" id="wachtlijst" />
+      <PillenPopperWaitlistDetails locale="nl" />
+      <PillenPopperSignup locale="nl" id="wachtlijst-onderaan" />
     </div>
   );
 }

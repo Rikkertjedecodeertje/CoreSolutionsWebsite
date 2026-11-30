@@ -114,8 +114,67 @@ async function checkWebsiteAnalytics() {
   }
 }
 
+async function checkWaitlists() {
+  const sources = ['Omroep West', 'AD', 'Omroep Delft', 'De Ondernemer', 'Den Haag FM', 'Drimble', 'Parkinson Vereniging'];
+  for (const [slug, width, reducedMotion] of [['wachtlijst', 1440, 'no-preference'], ['waitlist', 375, 'no-preference'], ['wachtlijst', 375, 'reduce']]) {
+    const nl = slug === 'wachtlijst';
+    const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion });
+    page.on('pageerror', (error) => errors.push(error.message));
+    await page.route('https://www.googletagmanager.com/gtm.js?id=GTM-WMSNWHWJ', (route) => route.fulfill({ body: '' }));
+    await page.route('https://www.youtube-nocookie.com/**', (route) => route.fulfill({ body: '' }));
+
+    try {
+      await page.goto('http://127.0.0.1:8765/portfolio/pillenpopper/' + slug + '/', { waitUntil: 'networkidle' });
+      const carousel = page.getByRole('region', { name: nl ? 'Gezien en gehoord bij' : 'Seen and heard on' });
+      const logos = carousel.getByRole('img');
+      assert.deepEqual(await logos.evaluateAll((images) => images.map((img) => img.alt)), sources);
+      await logos.evaluateAll((images) => Promise.all(images.map((img) => img.decode())));
+      const media = page.getByRole('region', { name: nl ? 'In de media' : 'In the media' });
+      assert.deepEqual([...new Set(await media.getByRole('img').evaluateAll((images) => images.map((img) => img.alt)))].sort(), [...sources].sort());
+      assert.equal(await media.getByRole('button', { name: /5:32/ }).count(), 1);
+      const video = page.locator('iframe[src*="/embed/inTvBd82SBE"]');
+      const faq = page.getByRole('region', { name: nl ? 'Veelgestelde vragen' : 'Frequently asked questions' });
+      const questions = faq.locator('summary');
+      assert.equal(await questions.count(), 5);
+      const firstForm = page.locator('#' + slug);
+      const lastForm = page.locator(nl ? '#wachtlijst-onderaan' : '#waitlist-bottom');
+      assert.equal(await page.locator('form[action*="docs.google.com/forms"]').count(), 2);
+      assert.equal(await firstForm.locator('form').getAttribute('action'), await lastForm.locator('form').getAttribute('action'));
+      assert.notEqual(await firstForm.locator('input[type="email"]').getAttribute('id'), await lastForm.locator('input[type="email"]').getAttribute('id'));
+
+      const order = await Promise.all([carousel, firstForm, media, video, faq, lastForm].map(
+        (section) => section.evaluate((element) => element.getBoundingClientRect().top + window.scrollY),
+      ));
+      assert.deepEqual(order, [...order].sort((a, b) => a - b));
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+
+      if (reducedMotion === 'reduce') {
+        assert.equal(await carousel.getByRole('button').count(), 0);
+        const firstX = (await logos.first().boundingBox()).x;
+        await page.waitForTimeout(150);
+        assert.equal((await logos.first().boundingBox()).x, firstX);
+      } else {
+        const firstX = (await logos.first().boundingBox()).x;
+        await page.waitForTimeout(150);
+        assert((await logos.first().boundingBox()).x < firstX, 'The carousel must advance');
+        await carousel.getByRole('button', { name: /pauzeren|pause/i }).click();
+        const pausedX = (await logos.first().boundingBox()).x;
+        await page.waitForTimeout(150);
+        assert.equal((await logos.first().boundingBox()).x, pausedX);
+      }
+
+      await questions.first().click();
+      assert.equal(await faq.locator('details[open]').count(), 1);
+      reports.push({ waitlist: slug, width, reducedMotion, logos: 'pass', sections: 'pass' });
+    } finally {
+      await page.close();
+    }
+  }
+}
+
 try {
   await checkWebsiteAnalytics();
+  await checkWaitlists();
   for (const width of [1440, 390]) {
     const page = await browser.newPage({ viewport: { width, height: 1000 }, reducedMotion: 'no-preference' });
     page.on('pageerror', (error) => errors.push(error.message));

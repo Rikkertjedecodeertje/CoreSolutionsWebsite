@@ -1,5 +1,6 @@
 import { PillenPopperSignup } from '@/components/PillenPopperSignup';
 import { PillenPopperHowItWorks } from '@/components/PillenPopperHowItWorks';
+import { PillenPopperWaitlistDetails, PillenPopperWaitlistLogos } from '@/components/PillenPopperWaitlistDetails';
 import type { Metadata } from 'next';
 import { ArrowDown, ArrowRight, Check } from 'lucide-react';
 import { assetPath } from '@/lib/sitePath';
@@ -39,8 +40,11 @@ export default function WaitlistPage() {
         <p><Check size={18} aria-hidden="true" /> Use your palm or forearm</p>
         <p><Check size={18} aria-hidden="true" /> Split without a sharp blade</p>
       </div>
+      <PillenPopperWaitlistLogos locale="en" />
       <PillenPopperHowItWorks locale="en" />
       <PillenPopperSignup locale="en" id="waitlist" />
+      <PillenPopperWaitlistDetails locale="en" />
+      <PillenPopperSignup locale="en" id="waitlist-bottom" />
     </div>
   );
 }
