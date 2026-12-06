@@ -115,7 +115,7 @@ async function checkWebsiteAnalytics() {
 }
 
 async function checkWaitlists() {
-  const sources = ['Omroep West', 'AD', 'Omroep Delft', 'De Ondernemer', 'Den Haag FM', 'Drimble', 'Parkinson Vereniging'];
+  const sources = ['Omroep West', 'AD', 'Omroep Delft', 'De Ondernemer', 'Den Haag FM', 'Drimble', 'Parkinson Vereniging', 'KBO Gelderland', 'ALS patiëntenvereniging'];
   for (const [slug, width, reducedMotion] of [['wachtlijst', 1440, 'no-preference'], ['waitlist', 375, 'no-preference'], ['wachtlijst', 375, 'reduce']]) {
     const nl = slug === 'wachtlijst';
     const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion });

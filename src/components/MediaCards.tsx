@@ -16,7 +16,8 @@ const images: Record<string, string> = {
 };
 
 export const sourceLogos: Record<string, string> = {
-  'KBO Gelderland': 'https://www.kbogelderland.nl/wp-content/uploads/2025/12/Afbeelding1.png',
+  'KBO Gelderland': '/images/press-logos/kbo-gelderland-logo.webp',
+  'ALS patiëntenvereniging': '/images/press-logos/als-patientenvereniging-logo.webp',
   'Omroep West': '/images/press-logos/omroep-west-logo.svg',
   AD: '/images/press-logos/ad-logo.png',
   'Omroep Delft': '/images/press-logos/omroep-delft-logo.png',

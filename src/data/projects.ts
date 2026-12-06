@@ -286,7 +286,14 @@ export const projects: Project[] = [
     ],
     "mediaMentions": [
       {
-        "title": "The PillenPopper on the website",
+        "title": "PillenPopper: a tool for pressing pills out of blister packs",
+        "description": "The ALS patients’ association explains how the PillenPopper helps people remove pills from blister packs (article in Dutch).",
+        "href": "https://www.alspatientenvereniging.nl/pillenpopper-hulpmiddel-om-pillen-uit-een-strip-te-drukken/",
+        "source": "ALS patiëntenvereniging",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "The PillenPopper on the KBO Gelderland website",
         "description": "KBO Gelderland explains how the PillenPopper helps people remove pills from blister packs and split suitable pills independently (article in Dutch).",
         "href": "https://www.kbogelderland.nl/nieuws/de-pillenpopper/",
         "source": "KBO Gelderland",

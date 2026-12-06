@@ -219,7 +219,14 @@ export const projectsNl: Project[] = [
     ],
     "mediaMentions": [
       {
-        "title": "De PillenPopper op de website",
+        "title": "PillenPopper: hulpmiddel om pillen uit een strip te drukken",
+        "description": "De ALS patiëntenvereniging beschrijft hoe je met de PillenPopper pillen uit een strip kunt drukken.",
+        "href": "https://www.alspatientenvereniging.nl/pillenpopper-hulpmiddel-om-pillen-uit-een-strip-te-drukken/",
+        "source": "ALS patiëntenvereniging",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "De PillenPopper op de katholieke Bond van Ouderen website",
         "description": "KBO Gelderland legt uit hoe de PillenPopper helpt om zelfstandig pillen uit strips te drukken en geschikte pillen te splitsen.",
         "href": "https://www.kbogelderland.nl/nieuws/de-pillenpopper/",
         "source": "KBO Gelderland",

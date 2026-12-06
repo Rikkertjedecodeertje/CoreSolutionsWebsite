@@ -10,7 +10,7 @@ import styles from './PillenPopperWaitlistDetails.module.css';
 type Locale = 'nl' | 'en';
 
 const sources = [
-  'Omroep West', 'AD', 'Omroep Delft', 'De Ondernemer', 'Den Haag FM', 'Drimble', 'Parkinson Vereniging',
+  'Omroep West', 'AD', 'Omroep Delft', 'De Ondernemer', 'Den Haag FM', 'Drimble', 'Parkinson Vereniging', 'KBO Gelderland', 'ALS patiëntenvereniging',
 ];
 
 const logos = sources.map((name) => ({ name, src: assetPath(sourceLogos[name]) }));
