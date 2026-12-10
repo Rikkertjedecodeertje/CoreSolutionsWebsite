@@ -47,7 +47,15 @@ export const projectsNl: Project[] = [
         note: 'Neem contact op met Core Solutions voor retail- of distributiemogelijkheden.',
       },
     ],
-    mediaMentions: [],
+    mediaMentions: [
+      {
+        title: 'Hielbeschermers',
+        description: 'Tomzorg neemt de iHeel® pads 3-Pack op in zijn overzicht van hielbeschermers.',
+        href: 'https://www.tomzorg.nl/mobiliteit/hielbeschermers',
+        source: 'Tomzorg',
+        linkLabel: 'Bekijk bij Tomzorg',
+      },
+    ],
     gallery: [
       {
         src: '/images/iheel-product.png',

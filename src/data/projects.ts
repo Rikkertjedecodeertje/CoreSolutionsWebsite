@@ -99,7 +99,15 @@ export const projects: Project[] = [
         note: 'Contact Core Solutions for retail or distribution opportunities.',
       },
     ],
-    mediaMentions: [],
+    mediaMentions: [
+      {
+        title: 'Tomzorg’s guide to heel protectors',
+        description: 'Tomzorg includes the iHeel® pads 3-Pack in its Dutch overview of heel protectors.',
+        href: 'https://www.tomzorg.nl/mobiliteit/hielbeschermers',
+        source: 'Tomzorg',
+        linkLabel: 'Read in Dutch',
+      },
+    ],
     gallery: [
       {
         src: '/images/iheel-product.png',
