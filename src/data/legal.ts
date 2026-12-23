@@ -307,7 +307,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "5. Website analytics and your settings",
           "paragraphs": [
-            "Google Analytics uses these cookies for site statistics. Advertising storage and ad personalisation are disabled.",
+            "Google Analytics uses these cookies for site statistics. Advertising storage and ad personalisation are disabled. On the PillenPopper waitlist, we retain the flyer code and the selected waitlist link in the current browser tab for up to 30 minutes. We store the form location and any applicable codes with the sign-up.",
             "Use the button below for coresolutionsglobal.com or the footer button on pillenpopper.com. Your choice applies to the site and browser where you make it. Switching analytics off also removes its cookies where the browser allows it.",
             "You can inspect, delete or block cookies and website data in your browser’s privacy settings. Browser settings also control location permissions. Blocking technical storage or cache may affect how websites work. Deleting browser data does not remove information already received by a provider."
           ],
@@ -626,7 +626,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "5. Webstatistieken en jouw instellingen",
           "paragraphs": [
-            "Google Analytics gebruikt deze cookies voor webstatistieken. Advertentieopslag en advertentiepersonalisatie staan uit.",
+            "Google Analytics gebruikt deze cookies voor webstatistieken. Advertentieopslag en advertentiepersonalisatie staan uit. Voor de PillenPopper-wachtlijst bewaren we de flyercode en aangeklikte wachtlijstlink maximaal 30 minuten in het huidige browsertabblad. Bij een inschrijving bewaren we de formulierplek en eventuele codes.",
             "Gebruik de knop hieronder voor coresolutionsglobal.com of de knop onderaan pillenpopper.com. Je keuze geldt voor de site en browser waarin je die maakt. Bij uitschakelen verwijdert de site ook de Analytics-cookies voor zover de browser dat toelaat.",
             "Je kunt cookies en websitegegevens bekijken, verwijderen of blokkeren via de privacyinstellingen van je browser. Daar kun je ook locatietoestemming beheren. Het blokkeren van technische opslag of cache kan de werking van websites beïnvloeden. Browsergegevens verwijderen wist geen gegevens die een aanbieder al heeft ontvangen."
           ],
