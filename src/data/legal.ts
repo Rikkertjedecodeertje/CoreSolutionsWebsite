@@ -12,7 +12,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
           "heading": "1. Who is responsible?",
           "paragraphs": [
             "Rik van Wieren, trading as Core Solutions, is responsible for the processing described in this policy. Core Solutions is a Dutch sole proprietorship registered with the Chamber of Commerce under number 78279070. For privacy questions or requests, email contact@coresolutionsglobal.com.",
-            "This policy covers coresolutionsglobal.com, including its Dutch pages, and contact arising from this website. Separate shops, marketplaces and retailers have their own privacy notices. If Core Solutions is the seller on another channel, that channel’s notice and the applicable seller information also explain the processing connected with your order."
+            "This policy covers coresolutionsglobal.com and pillenpopper.com, including their Dutch pages, and contact arising from these websites. Separate shops, marketplaces and retailers have their own privacy notices. If Core Solutions is the seller on another channel, that channel’s notice and the applicable seller information also explain the processing connected with your order."
           ]
         },
         {
@@ -39,7 +39,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
               ],
               [
                 "Limited website analytics (Google Analytics)",
-                "Pages viewed, referring pages, interactions and technical information such as browser and screen resolution. Google receives the IP address with the request. Measurement uses no analytics cookies.",
+                "Pages viewed, referring pages, interactions and technical information such as browser and screen resolution. Google receives the IP address with the request. Analytics cookies distinguish browsers and maintain sessions.",
                 "Understanding how the website is used so we can improve it. Where personal data is processed, the legal basis is legitimate interests."
               ],
               [
@@ -79,7 +79,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
             "Website hosting and delivery use GitHub Pages. Our business email uses Google Workspace. These providers may receive the data needed to deliver their services. The OpenStreetMap Foundation receives the map and postcode requests described above. Their own privacy notices explain processing for which they are independently responsible.",
             "Data may also be shared with an adviser, service provider or competent authority when necessary for handling an agreement, a legal obligation or a legal claim. We do not sell your personal data. Where a provider processes personal data on our behalf, the GDPR requires appropriate processor terms and safeguards.",
             "The PillenPopper sign-up form is embedded from Google Forms. When the form loads, your browser contacts Google, which may receive technical information such as your IP address and browser information. Submitted email addresses and consent responses are processed in Google Forms and a linked Google Sheet within our Google Workspace account, with access restricted to authorised people. Google may also process service and account data under its own privacy policy.",
-            "We use Google Analytics 4 through Google Tag Manager for limited website statistics. Google Ireland Limited receives information for this service. Advertising storage and ad personalisation are disabled. You can turn off website analytics in the Cookie Policy."
+            "We use Google Analytics 4 for website statistics. Google Ireland Limited receives information for this service. Advertising storage and ad personalisation are disabled. You can turn off analytics in the Cookie Policy on coresolutionsglobal.com or in the footer on pillenpopper.com."
           ]
         },
         {
@@ -118,7 +118,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "9. Updates and further information",
           "paragraphs": [
-            "This version takes effect on 18 November 2026. We update this policy when relevant processing changes and show the revision date on this page. Where the law requires additional information or consent, we provide it before the new processing begins. For cookies and similar technologies, also read our Cookie Policy."
+            "This version takes effect on 23 December 2026. We update this policy when relevant processing changes and show the revision date on this page. Where the law requires additional information or consent, we provide it before the new processing begins. For cookies and similar technologies, also read our Cookie Policy."
           ],
           "links": [
             {
@@ -225,14 +225,14 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "1. About this policy",
           "paragraphs": [
-            "This policy applies to coresolutionsglobal.com, including its Dutch pages. The website is operated by Rik van Wieren, trading as Core Solutions, Chamber of Commerce number 78279070. Questions: contact@coresolutionsglobal.com.",
+            "This policy applies to coresolutionsglobal.com and pillenpopper.com, including their Dutch pages. The website is operated by Rik van Wieren, trading as Core Solutions, Chamber of Commerce number 78279070. Questions: contact@coresolutionsglobal.com.",
             "Cookies are small files saved on your device. Similar technologies include local storage and tools that read information from your device. Dutch cookie rules, including Article 11.7a of the Telecommunications Act, and the GDPR govern their use."
           ]
         },
         {
           "heading": "2. What this website uses",
           "paragraphs": [
-            "We use Google Analytics 4 through Google Tag Manager to measure use of the website. By default this runs without analytics cookies. The page address determines the language. The embedded Google Forms service is described separately below.",
+            "We use Google Analytics 4 to measure use of our websites with analytics cookies. The page address determines the language. The embedded Google Forms service is described separately below.",
             "Choices in the store locator are kept only in the current page’s memory. This is temporary application state, not a cookie or local-storage profile. It is cleared when you refresh or leave that page."
           ],
           "table": {
@@ -245,7 +245,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
               [
                 "Google Analytics 4",
                 "Measures page visits and interactions to improve the website.",
-                "No analytics cookies or persistent browser identifiers for this measurement."
+                "_ga and _ga_<container-id>, up to two years from the latest measured visit, subject to browser limits."
               ],
               [
                 "coresolutions.analytics-opt-out (local storage)",
@@ -299,16 +299,16 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
               "href": "https://policies.google.com/technologies/cookies"
             },
             {
-              "label": "Google on measurement without cookies",
-              "href": "https://support.google.com/analytics/answer/13802165"
+              "label": "Google Analytics cookies",
+              "href": "https://developers.google.com/analytics/devguides/collection/ga4/tag-options"
             }
           ]
         },
         {
           "heading": "5. Website analytics and your settings",
           "paragraphs": [
-            "Google Analytics receives limited measurements without analytics cookies. The site removes its legacy Analytics cookies where your browser allows it.",
-            "Use the button below to turn website analytics off in this browser or to turn them on again. The rest of the website remains available.",
+            "Google Analytics uses these cookies for site statistics. Advertising storage and ad personalisation are disabled.",
+            "Use the button below for coresolutionsglobal.com or the footer button on pillenpopper.com. Your choice applies to the site and browser where you make it. Switching analytics off also removes its cookies where the browser allows it.",
             "You can inspect, delete or block cookies and website data in your browser’s privacy settings. Browser settings also control location permissions. Blocking technical storage or cache may affect how websites work. Deleting browser data does not remove information already received by a provider."
           ],
           "id": "website-analytics"
@@ -316,7 +316,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "6. Updates and contact",
           "paragraphs": [
-            "This version takes effect on 18 November 2026. We update the policy when the website’s technologies change. For personal-data purposes, legal bases, retention and your GDPR rights, read our Privacy Policy. Contact contact@coresolutionsglobal.com with questions."
+            "This version takes effect on 23 December 2026. We update the policy when the website’s technologies change. For personal-data purposes, legal bases, retention and your GDPR rights, read our Privacy Policy. Contact contact@coresolutionsglobal.com with questions."
           ]
         }
       ]
@@ -331,7 +331,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
           "heading": "1. Wie is verantwoordelijk?",
           "paragraphs": [
             "Rik van Wieren, handelend onder de naam Core Solutions, is verantwoordelijk voor de verwerkingen in dit beleid. Core Solutions is een Nederlandse eenmanszaak, ingeschreven bij de Kamer van Koophandel onder nummer 78279070. Voor privacyvragen of verzoeken kun je mailen naar contact@coresolutionsglobal.com.",
-            "Dit beleid geldt voor coresolutionsglobal.com, inclusief de Nederlandse pagina’s, en contact dat uit deze website voortkomt. Andere webshops, marketplaces en winkels hebben eigen privacyverklaringen. Als Core Solutions op een ander kanaal de verkoper is, geven de privacyverklaring van dat kanaal en de toepasselijke verkopersinformatie ook uitleg over de verwerking rond je bestelling."
+            "Dit beleid geldt voor coresolutionsglobal.com en pillenpopper.com, inclusief de Nederlandse pagina’s, en contact dat uit deze websites voortkomt. Andere webshops, marketplaces en winkels hebben eigen privacyverklaringen. Als Core Solutions op een ander kanaal de verkoper is, geven de privacyverklaring van dat kanaal en de toepasselijke verkopersinformatie ook uitleg over de verwerking rond je bestelling."
           ]
         },
         {
@@ -358,7 +358,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
               ],
               [
                 "Beperkte webstatistieken (Google Analytics)",
-                "Bezochte pagina’s, verwijzende pagina’s, interacties en technische gegevens zoals browser en schermresolutie. Bij het verzoek ontvangt Google het IP-adres. De meting gebruikt geen analyticscookies.",
+                "Bezochte pagina’s, verwijzende pagina’s, interacties en technische gegevens zoals browser en schermresolutie. Bij het verzoek ontvangt Google het IP-adres. Analyticscookies onderscheiden browsers en houden sessies bij.",
                 "Inzicht in het gebruik van onze website om deze te verbeteren. Grondslag voor zover persoonsgegevens worden verwerkt: gerechtvaardigd belang."
               ],
               [
@@ -398,7 +398,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
             "De website wordt gehost en geleverd via GitHub Pages. Voor zakelijke e-mail gebruiken we Google Workspace. Deze aanbieders kunnen gegevens ontvangen die nodig zijn om hun diensten te leveren. De OpenStreetMap Foundation ontvangt de hierboven beschreven kaart- en postcodeaanvragen. Hun eigen privacyverklaringen beschrijven verwerkingen waarvoor zij zelf verantwoordelijk zijn.",
             "Gegevens kunnen daarnaast worden gedeeld met een adviseur, dienstverlener of bevoegde instantie als dit noodzakelijk is voor een overeenkomst, wettelijke verplichting of juridische aanspraak. We verkopen je persoonsgegevens niet. Wanneer een aanbieder persoonsgegevens namens ons verwerkt, vereist de AVG passende verwerkersafspraken en waarborgen.",
             "Het inschrijfformulier voor de PillenPopper is ingesloten via Google Forms. Bij het laden maakt je browser verbinding met Google, dat technische informatie zoals je IP-adres en browsergegevens kan ontvangen. Ingestuurde e-mailadressen en toestemmingsantwoorden worden verwerkt in Google Forms en een gekoppelde Google Sheet binnen ons Google Workspace-account, met toegang voor bevoegde personen. Google kan daarnaast dienst- en accountgegevens verwerken volgens het eigen privacybeleid.",
-            "Voor beperkte webstatistieken gebruiken we Google Analytics 4 via Google Tag Manager. Google Ireland Limited ontvangt gegevens voor deze dienst. Advertentieopslag en advertentiepersonalisatie staan uit. Via het Cookiebeleid kun je webstatistieken uitzetten."
+            "Voor webstatistieken gebruiken we Google Analytics 4. Google Ireland Limited ontvangt gegevens voor deze dienst. Advertentieopslag en advertentiepersonalisatie staan uit. Je kunt webstatistieken uitzetten in het Cookiebeleid op coresolutionsglobal.com of onderaan pillenpopper.com."
           ]
         },
         {
@@ -437,7 +437,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "9. Wijzigingen en meer informatie",
           "paragraphs": [
-            "Deze versie geldt vanaf 18 november 2026. We werken dit beleid bij als relevante verwerkingen veranderen en tonen de wijzigingsdatum op deze pagina. Waar extra informatie of toestemming wettelijk nodig is, regelen we dit voordat de nieuwe verwerking begint. Lees voor cookies en vergelijkbare technieken ook ons Cookiebeleid."
+            "Deze versie geldt vanaf 23 december 2026. We werken dit beleid bij als relevante verwerkingen veranderen en tonen de wijzigingsdatum op deze pagina. Waar extra informatie of toestemming wettelijk nodig is, regelen we dit voordat de nieuwe verwerking begint. Lees voor cookies en vergelijkbare technieken ook ons Cookiebeleid."
           ],
           "links": [
             {
@@ -544,14 +544,14 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "1. Over dit beleid",
           "paragraphs": [
-            "Dit beleid geldt voor coresolutionsglobal.com, inclusief de Nederlandse pagina’s. De website wordt beheerd door Rik van Wieren, handelend onder de naam Core Solutions, KvK-nummer 78279070. Vragen: contact@coresolutionsglobal.com.",
+            "Dit beleid geldt voor coresolutionsglobal.com en pillenpopper.com, inclusief de Nederlandse pagina’s. De website wordt beheerd door Rik van Wieren, handelend onder de naam Core Solutions, KvK-nummer 78279070. Vragen: contact@coresolutionsglobal.com.",
             "Cookies zijn kleine bestanden die op je apparaat worden opgeslagen. Vergelijkbare technieken zijn bijvoorbeeld lokale opslag en technieken die informatie op je apparaat uitlezen. De Nederlandse cookieregels, waaronder artikel 11.7a Telecommunicatiewet, en de AVG bepalen hoe deze technieken mogen worden gebruikt."
           ]
         },
         {
           "heading": "2. Wat gebruikt deze website?",
           "paragraphs": [
-            "We gebruiken Google Analytics 4 via Google Tag Manager om het gebruik van onze website te meten. Dit gebeurt standaard zonder analyticscookies. De taal volgt uit het pagina-adres. Het ingesloten Google Forms-formulier wordt hieronder apart beschreven.",
+            "We gebruiken Google Analytics 4 met analyticscookies om het gebruik van onze websites te meten. De taal volgt uit het pagina-adres. Het ingesloten Google Forms-formulier wordt hieronder apart beschreven.",
             "Keuzes in de winkelzoeker staan alleen in het geheugen van de huidige pagina. Dit is tijdelijke paginastaat en geen cookie of profiel in lokale opslag. Deze staat wordt gewist als je de pagina vernieuwt of verlaat."
           ],
           "table": {
@@ -564,7 +564,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
               [
                 "Google Analytics 4",
                 "Meet paginabezoeken en interacties om de website te verbeteren.",
-                "Geen analyticscookies of blijvende browser-ID’s voor deze meting."
+                "_ga en _ga_<container-id>, maximaal twee jaar vanaf het laatste gemeten bezoek, afhankelijk van browserlimieten."
               ],
               [
                 "coresolutions.analytics-opt-out (lokale opslag)",
@@ -618,16 +618,16 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
               "href": "https://policies.google.com/technologies/cookies"
             },
             {
-              "label": "Google over metingen zonder cookies",
-              "href": "https://support.google.com/analytics/answer/13802165"
+              "label": "Google Analytics-cookies",
+              "href": "https://developers.google.com/analytics/devguides/collection/ga4/tag-options"
             }
           ]
         },
         {
           "heading": "5. Webstatistieken en jouw instellingen",
           "paragraphs": [
-            "Google Analytics ontvangt beperkte metingen zonder analyticscookies. De site verwijdert de eigen Analytics-cookies uit de eerdere inrichting voor zover je browser dat toelaat.",
-            "Gebruik de knop hieronder om webstatistieken voor deze browser uit te zetten of later weer aan te zetten. De rest van de website blijft beschikbaar.",
+            "Google Analytics gebruikt deze cookies voor webstatistieken. Advertentieopslag en advertentiepersonalisatie staan uit.",
+            "Gebruik de knop hieronder voor coresolutionsglobal.com of de knop onderaan pillenpopper.com. Je keuze geldt voor de site en browser waarin je die maakt. Bij uitschakelen verwijdert de site ook de Analytics-cookies voor zover de browser dat toelaat.",
             "Je kunt cookies en websitegegevens bekijken, verwijderen of blokkeren via de privacyinstellingen van je browser. Daar kun je ook locatietoestemming beheren. Het blokkeren van technische opslag of cache kan de werking van websites beïnvloeden. Browsergegevens verwijderen wist geen gegevens die een aanbieder al heeft ontvangen."
           ],
           "id": "website-analytics"
@@ -635,7 +635,7 @@ export const legalContent: Record<LegalLocale, Record<PolicyKind, PolicyContent>
         {
           "heading": "6. Wijzigingen en contact",
           "paragraphs": [
-            "Deze versie geldt vanaf 18 november 2026. We werken dit beleid bij als de gebruikte technieken veranderen. Lees ons Privacybeleid voor de verwerkingsdoelen, grondslagen, bewaartermijnen en je AVG-rechten. Mail contact@coresolutionsglobal.com voor vragen."
+            "Deze versie geldt vanaf 23 december 2026. We werken dit beleid bij als de gebruikte technieken veranderen. Lees ons Privacybeleid voor de verwerkingsdoelen, grondslagen, bewaartermijnen en je AVG-rechten. Mail contact@coresolutionsglobal.com voor vragen."
           ]
         }
       ]
