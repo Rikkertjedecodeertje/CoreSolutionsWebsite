@@ -91,7 +91,7 @@ export function Footer() {
     <footer className="border-t border-[#e4dfe8] bg-[#faf9f6] text-[#5e626d]">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-5 py-7 text-xs lg:px-8">
         <p>© 2026 Core Solutions</p>
-        <div className="flex flex-wrap gap-5"><Link className="hover:text-[#7547a4]" href={isNl ? '/nl/portfolio/pillenpopper/' : '/portfolio/pillenpopper/'}>{isNl ? 'Meer over de PillenPopper' : 'More about the PillenPopper'}</Link><a className="hover:text-[#7547a4]" href="mailto:contact@coresolutionsglobal.com">Contact</a><Link className="hover:text-[#7547a4]" href={isNl ? '/nl/privacy-policy/' : '/privacy-policy/'}>{isNl ? 'Privacybeleid' : 'Privacy policy'}</Link></div>
+        <div className="flex flex-wrap gap-5"><a className="hover:text-[#7547a4]" href={isNl ? '#wachtlijst-onderaan' : '#waitlist-bottom'}>{isNl ? 'Op de wachtlijst' : 'Join the waitlist'}</a><Link className="hover:text-[#7547a4]" href={isNl ? '/nl/portfolio/pillenpopper/' : '/portfolio/pillenpopper/'}>{isNl ? 'Meer over de PillenPopper' : 'More about the PillenPopper'}</Link><a className="hover:text-[#7547a4]" href="mailto:contact@coresolutionsglobal.com">Contact</a><Link className="hover:text-[#7547a4]" href={isNl ? '/nl/privacy-policy/' : '/privacy-policy/'}>{isNl ? 'Privacybeleid' : 'Privacy policy'}</Link></div>
       </div>
     </footer>
   );
