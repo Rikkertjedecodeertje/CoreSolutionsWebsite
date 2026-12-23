@@ -4,7 +4,6 @@ const scriptId = 'core-solutions-gtm';
 const disabledFlag = 'ga-disable-G-MBPRCG2KGY';
 
 const denied = {
-  analytics_storage: 'denied',
   ad_storage: 'denied',
   ad_user_data: 'denied',
   ad_personalization: 'denied',
@@ -33,7 +32,7 @@ export function isAnalyticsOptedOut(): boolean {
   return false;
 }
 
-function removeLegacyAnalyticsCookies() {
+function removeAnalyticsCookies() {
   const host = window.location.hostname;
   const onCoreDomain = host === 'coresolutionsglobal.com' || host.endsWith('.coresolutionsglobal.com');
 
@@ -51,7 +50,11 @@ function removeLegacyAnalyticsCookies() {
 export function syncWebsiteAnalytics() {
   const target = window as AnalyticsWindow;
   target[disabledFlag] = isAnalyticsOptedOut();
-  if (target[disabledFlag] || document.getElementById(scriptId)) return;
+  if (target[disabledFlag]) {
+    removeAnalyticsCookies();
+    return;
+  }
+  if (document.getElementById(scriptId)) return;
 
   const dataLayer = target.dataLayer ??= [];
   function gtag(..._command: unknown[]) {
@@ -74,7 +77,6 @@ export function syncWebsiteAnalytics() {
 }
 
 export function initializeWebsiteAnalytics() {
-  removeLegacyAnalyticsCookies();
   syncWebsiteAnalytics();
 }
 
