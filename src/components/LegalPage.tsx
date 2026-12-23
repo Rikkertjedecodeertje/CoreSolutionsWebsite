@@ -5,7 +5,7 @@ const policyPaths: Record<PolicyKind, string> = { privacy: '/privacy-policy/', t
 export function LegalPage({ locale, kind }: { locale: LegalLocale; kind: PolicyKind }) {
   const policy = legalContent[locale][kind];
   const prefix = locale === 'nl' ? '/nl' : '';
-  const updated = kind === 'terms' ? '2026-10-07' : '2026-11-18';
+  const updated = kind === 'terms' ? '2026-10-07' : '2026-12-23';
   const formattedDate = new Intl.DateTimeFormat(locale === 'nl' ? 'nl-NL' : 'en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   }).format(new Date(updated));
