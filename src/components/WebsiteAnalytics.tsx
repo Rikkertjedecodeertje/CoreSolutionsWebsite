@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Script from 'next/script';
+import { assetPath } from '@/lib/sitePath';
 import {
   analyticsOptOutKey,
   initializeWebsiteAnalytics,
@@ -21,7 +23,7 @@ export function WebsiteAnalytics() {
     return () => window.removeEventListener('storage', syncAcrossTabs);
   }, []);
 
-  return null;
+  return <Script src={assetPath('/waitlist-attribution.js?v=1')} strategy="afterInteractive" />;
 }
 
 export function AnalyticsOptOut({ locale }: { locale: 'nl' | 'en' }) {
